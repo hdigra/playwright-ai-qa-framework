@@ -1,0 +1,128 @@
+version: "1.0"
+framework: "playwright-ai-qa-framework"
+target_application:
+  name: "SauceDemo"
+  url: "https://www.saucedemo.com"
+  description: "Public e-commerce demo app ideal for deterministic E2E login, catalog, cart, and checkout testing."
+
+commit_policy:
+  format: "[{employee_id}] [{name}] {type}({scope}): {summary}"
+  author_format: "{name} ({employee_id}) <{email}>"
+  step_by_step_push: true
+  require_owner_match: true
+
+agents:
+  - employee_id: "QA-001"
+    name: "Aarav Mehta"
+    email: "qa-001@qa-team.local"
+    role: "Lead Framework Architect"
+    owned_paths:
+      - "README.md"
+      - "pyproject.toml"
+      - ".gitignore"
+      - "CODEOWNERS"
+      - "agents/"
+    skills:
+      - "architecture"
+      - "governance"
+      - "packaging"
+      - "routing"
+      - "documentation"
+      - "code-review"
+
+  - employee_id: "QA-002"
+    name: "Maya Patel"
+    email: "qa-002@qa-team.local"
+    role: "Config & Secrets Engineer"
+    owned_paths:
+      - "src/config/"
+      - "configs/"
+      - ".env.example"
+    skills:
+      - "configuration"
+      - "pydantic-settings"
+      - "secrets"
+      - "environment"
+      - "env"
+      - "credentials"
+
+  - employee_id: "QA-003"
+    name: "Liam O'Connor"
+    email: "qa-003@qa-team.local"
+    role: "Core Base Layer Engineer"
+    owned_paths:
+      - "src/core/"
+    skills:
+      - "base-class"
+      - "playwright"
+      - "waits"
+      - "logging"
+      - "tracing"
+      - "screenshots"
+      - "retry"
+
+  - employee_id: "QA-004"
+    name: "Priya Nair"
+    email: "qa-004@qa-team.local"
+    role: "Page Object Model Engineer"
+    owned_paths:
+      - "src/pages/"
+      - "src/components/"
+    skills:
+      - "pom"
+      - "page-object"
+      - "locators"
+      - "selectors"
+      - "ui-components"
+      - "accessibility"
+
+  - employee_id: "QA-005"
+    name: "Noah Kim"
+    email: "qa-005@qa-team.local"
+    role: "Test Automation Engineer"
+    owned_paths:
+      - "tests/"
+      - "test_data/"
+    skills:
+      - "pytest"
+      - "e2e"
+      - "smoke"
+      - "regression"
+      - "fixtures"
+      - "test-data"
+      - "assertions"
+
+  - employee_id: "QA-006"
+    name: "Zara Chen"
+    email: "qa-006@qa-team.local"
+    role: "AI Testing & Agent Engineer"
+    owned_paths:
+      - "src/ai/"
+      - "tests/ai/"
+    skills:
+      - "ai"
+      - "llm"
+      - "self-healing"
+      - "failure-triage"
+      - "anomaly-detection"
+      - "agentic-testing"
+      - "prompt-testing"
+
+  - employee_id: "QA-007"
+    name: "Lucas Silva"
+    email: "qa-007@qa-team.local"
+    role: "DevOps & CI/CD Engineer"
+    owned_paths:
+      - ".github/"
+      - "Jenkinsfile"
+      - "Dockerfile"
+      - "docker-compose.yml"
+      - "scripts/"
+    skills:
+      - "ci-cd"
+      - "github-actions"
+      - "jenkins"
+      - "docker"
+      - "deployment"
+      - "reporting"
+      - "allure"

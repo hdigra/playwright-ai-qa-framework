@@ -1,0 +1,38 @@
+# Environment & Secrets (NEVER commit real secrets)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+
+# Playwright & Reports
+test-results/
+playwright-report/
+allure-results/
+allure-report/
+reports/
+screenshots/
+traces/
+videos/
+logs/
+*.log
+
+# IDE
+.vscode/
+.idea/
+.DS_Store

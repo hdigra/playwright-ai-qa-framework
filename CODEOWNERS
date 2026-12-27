@@ -1,0 +1,29 @@
+# Multi-Agent QA Team Code Ownership
+# Format: <path> @<employee-id> (<name> - <role>)
+
+README.md                 @QA-001 # Aarav Mehta - Lead Framework Architect
+pyproject.toml            @QA-001 # Aarav Mehta - Lead Framework Architect
+.gitignore                @QA-001 # Aarav Mehta - Lead Framework Architect
+agents/                   @QA-001 # Aarav Mehta - Lead Framework Architect
+CODEOWNERS                @QA-001 # Aarav Mehta - Lead Framework Architect
+
+src/config/               @QA-002 # Maya Patel - Config & Secrets Engineer
+configs/                  @QA-002 # Maya Patel - Config & Secrets Engineer
+.env.example              @QA-002 # Maya Patel - Config & Secrets Engineer
+
+src/core/                 @QA-003 # Liam O'Connor - Core Base Layer Engineer
+
+src/pages/                @QA-004 # Priya Nair - Page Object Model Engineer
+src/components/           @QA-004 # Priya Nair - Page Object Model Engineer
+
+tests/                    @QA-005 # Noah Kim - Test Automation Engineer
+test_data/                @QA-005 # Noah Kim - Test Automation Engineer
+
+src/ai/                   @QA-006 # Zara Chen - AI Testing & Agent Engineer
+tests/ai/                 @QA-006 # Zara Chen - AI Testing & Agent Engineer
+
+.github/                  @QA-007 # Lucas Silva - DevOps & CI/CD Engineer
+Jenkinsfile               @QA-007 # Lucas Silva - DevOps & CI/CD Engineer
+Dockerfile                @QA-007 # Lucas Silva - DevOps & CI/CD Engineer
+docker-compose.yml        @QA-007 # Lucas Silva - DevOps & CI/CD Engineer
+scripts/                  @QA-007 # Lucas Silva - DevOps & CI/CD Engineer
