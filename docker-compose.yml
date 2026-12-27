@@ -1,0 +1,15 @@
+# Owner: QA-007 — Lucas Silva (DevOps & CI/CD Engineer)
+services:
+  playwright-qa:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    env_file:
+      - .env
+    environment:
+      - HEADLESS=true
+    volumes:
+      - ./reports:/app/reports
+      - ./allure-results:/app/allure-results
+      - ./screenshots:/app/screenshots
+    command: ["pytest", "-m", "smoke", "--browser", "chromium"]
