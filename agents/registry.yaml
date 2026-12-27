@@ -126,3 +126,18 @@ agents:
       - "deployment"
       - "reporting"
       - "allure"
+
+  - employee_id: "QA-008"
+    name: "Elena Vance"
+    email: "qa-008@qa-team.local"
+    role: "Negative & Edge-Case Testing Engineer"
+    owned_paths:
+      - "tests/negative/"
+    skills:
+      - "negative-testing"
+      - "edge-cases"
+      - "security-input"
+      - "xss"
+      - "sqli"
+      - "boundary-testing"
+      - "auth-bypass"

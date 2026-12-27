@@ -20,6 +20,7 @@ tests/                    @QA-005 # Noah Kim - Test Automation Engineer
 test_data/                @QA-005 # Noah Kim - Test Automation Engineer
 
 src/ai/                   @QA-006 # Zara Chen - AI Testing & Agent Engineer
+tests/negative/           @QA-008 # Elena Vance - Negative & Edge-Case Testing Engineer
 tests/ai/                 @QA-006 # Zara Chen - AI Testing & Agent Engineer
 
 .github/                  @QA-007 # Lucas Silva - DevOps & CI/CD Engineer

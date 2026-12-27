@@ -50,6 +50,7 @@ markers = [
     "auth: authentication and session tests",
     "checkout: cart and checkout workflow tests",
     "ai: AI-assisted testing, self-healing, and triage tests",
+    "negative: negative, boundary, security-input, and edge-case tests",
 ]
 log_cli = true
 log_cli_level = "INFO"
