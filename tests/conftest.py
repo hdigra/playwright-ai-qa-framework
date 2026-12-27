@@ -1,4 +1,4 @@
-"""Shared pytest fixtures for Playwright E2E and AI tests.
+"""Shared pytest fixtures for OrangeHRM Playwright E2E and AI tests.
 
 Owner: QA-005 — Noah Kim (Test Automation Engineer)
 """
@@ -9,15 +9,13 @@ import pytest
 from playwright.sync_api import Page
 
 from src.config.settings import Settings, get_settings
-from src.pages.cart_page import CartPage
-from src.pages.checkout_page import CheckoutPage
-from src.pages.inventory_page import InventoryPage
+from src.pages.dashboard_page import DashboardPage
 from src.pages.login_page import LoginPage
 
 
 @pytest.fixture(scope="session")
 def settings() -> Settings:
-    """Provide validated environment settings for the session."""
+    """Provide validated environment settings loaded from configs/app.properties + .env."""
     return get_settings()
 
 
@@ -27,31 +25,21 @@ def login_page(page: Page, settings: Settings) -> LoginPage:
 
 
 @pytest.fixture
-def inventory_page(page: Page, settings: Settings) -> InventoryPage:
-    return InventoryPage(page, settings)
+def dashboard_page(page: Page, settings: Settings) -> DashboardPage:
+    return DashboardPage(page, settings)
 
 
 @pytest.fixture
-def cart_page(page: Page, settings: Settings) -> CartPage:
-    return CartPage(page, settings)
-
-
-@pytest.fixture
-def checkout_page(page: Page, settings: Settings) -> CheckoutPage:
-    return CheckoutPage(page, settings)
-
-
-@pytest.fixture
-def authenticated_inventory(
+def authenticated_dashboard(
     login_page: LoginPage,
-    inventory_page: InventoryPage,
+    dashboard_page: DashboardPage,
     settings: Settings,
-) -> InventoryPage:
-    """Log in using configured credentials and return the loaded InventoryPage."""
+) -> DashboardPage:
+    """Log in using configured credentials and return the loaded DashboardPage."""
     login_page.open()
     login_page.login(
-        settings.sauce_username,
-        settings.sauce_password.get_secret_value(),
+        settings.orangehrm_username,
+        settings.orangehrm_password.get_secret_value(),
     )
-    assert inventory_page.is_loaded(), "Expected Inventory page to load after login."
-    return inventory_page
+    assert dashboard_page.is_loaded(), "Expected OrangeHRM Dashboard to load after login."
+    return dashboard_page
