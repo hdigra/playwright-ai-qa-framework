@@ -8,6 +8,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import re
 from dataclasses import dataclass
 from pathlib import Path
 from typing import Any
@@ -49,7 +50,9 @@ def route_task(task_description: str, registry: dict[str, Any] | None = None) ->
         matches: list[str] = []
         for skill in agent.get("skills", []):
             skill_token = skill.lower()
-            if skill_token in text or skill_token.replace("-", " ") in text:
+            pattern = r"\b" + re.escape(skill_token) + r"\b"
+            alt_pattern = r"\b" + re.escape(skill_token.replace("-", " ")) + r"\b"
+            if re.search(pattern, text) or re.search(alt_pattern, text):
                 matches.append(skill)
         for owned in agent.get("owned_paths", []):
             clean = owned.strip("/").lower()
